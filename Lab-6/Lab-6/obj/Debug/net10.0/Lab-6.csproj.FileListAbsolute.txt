@@ -1,0 +1,15 @@
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.AssemblyInfoInputs.cache
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.AssemblyInfo.cs
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.csproj.CoreCompileInputs.cache
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\bin\Debug\net10.0\Lab-6.exe
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\bin\Debug\net10.0\Lab-6.deps.json
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\bin\Debug\net10.0\Lab-6.runtimeconfig.json
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\bin\Debug\net10.0\Lab-6.dll
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\bin\Debug\net10.0\Lab-6.pdb
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.dll
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\refint\Lab-6.dll
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.pdb
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.genruntimeconfig.cache
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\ref\Lab-6.dll
+C:\Users\ZEYNEP\source\repos\Lab-6\Lab-6\obj\Debug\net10.0\Lab-6.csproj.Up2Date
